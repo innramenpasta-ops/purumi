@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://innramenpasta-ops.github.io/purumi/sitemap.xml
