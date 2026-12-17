@@ -536,6 +536,18 @@
   .modal-price .was { font-size: 13px; font-weight: 500; color: var(--sub); text-decoration: line-through; }
   .modal-sold { display: inline-block; margin-top: 8px; font-size: 11.5px; font-weight: 700; background: rgba(29,29,31,0.82); color: #fff; padding: 3px 10px; border-radius: 980px; }
   .modal-desc { margin-top: 14px; font-size: 14px; line-height: 1.62; color: var(--text); }
+  .opt-block { margin-top: 16px; }
+  .opt-title { font-size: 12px; font-weight: 700; color: var(--sub); letter-spacing: 0.02em; }
+  .opt-group { margin-top: 10px; }
+  .opt-group-name { font-size: 13.5px; font-weight: 600; }
+  .opt-values { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .opt-chip {
+    font-size: 12.5px; padding: 6px 11px; border-radius: 980px;
+    background: var(--pill-bg); color: var(--text); display: inline-flex; gap: 5px; align-items: center;
+  }
+  .opt-chip em { font-style: normal; font-weight: 600; color: var(--accent); }
+  .opt-chip.dim { opacity: 0.45; text-decoration: line-through; }
+  .opt-note { margin-top: 8px; font-size: 12px; color: var(--sub); }
   .spec-list { list-style: none; margin-top: 16px; border-top: 1px solid var(--border); }
   .spec-list li {
     padding: 10px 0; border-bottom: 1px solid var(--border);
@@ -642,7 +654,7 @@
     <button class="filter-reset hidden" id="filterReset" type="button">전체 보기</button>
   </div>
   <div class="products" id="productGrid">
-      <article class="card " data-cat="사육장" data-no="13920967294" tabindex="0" role="button" aria-label="푸르미 초콜릿 사육장 상세 보기">
+      <article class="card ", data-cat="사육장" data-no="13920967294" tabindex="0" role="button" aria-label="푸르미 초콜릿 사육장 상세 보기">
         
         <div class="card-art"><img src="products/prod_13920967294.jpg" alt="푸르미 초콜릿 사육장" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
@@ -652,27 +664,27 @@
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card " data-cat="사육장" data-no="13867219639" tabindex="0" role="button" aria-label="푸르미 빨대 사육장 상세 보기">
+      <article class="card ", data-cat="사육장" data-no="13867219639" tabindex="0" role="button" aria-label="푸르미 빨대 사육장 상세 보기">
         
         <div class="card-art"><img src="products/prod_13867219639.jpg" alt="푸르미 빨대 사육장" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
           <div class="eyebrow">사육장</div>
           <h3>푸르미 빨대 사육장</h3>
-          <div class="c-prices"><span class="c-price">30,000원</span><span class="c-was">45,000원</span></div>
+          <div class="c-prices"><span class="c-price">30,000원부터</span><span class="c-was">45,000원</span></div>
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card " data-cat="사육장" data-no="13755460500" tabindex="0" role="button" aria-label="푸르미 누아사육장 7세대 기본형 상세 보기">
+      <article class="card ", data-cat="사육장" data-no="13755460500" tabindex="0" role="button" aria-label="푸르미 누아사육장 7세대 기본형 상세 보기">
         
         <div class="card-art"><img src="products/prod_13755460500.jpg" alt="푸르미 누아사육장 7세대 기본형" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
           <div class="eyebrow">사육장</div>
           <h3>푸르미 누아사육장 7세대 기본형</h3>
-          <div class="c-prices"><span class="c-price">19,900원</span><span class="c-was">25,000원</span></div>
+          <div class="c-prices"><span class="c-price">19,900원부터</span><span class="c-was">25,000원</span></div>
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card " data-cat="먹탐장·파츠" data-no="13943423332" tabindex="0" role="button" aria-label="빨대사육장 먹탐장 중형 상세 보기">
+      <article class="card ", data-cat="먹탐장·파츠" data-no="13943423332" tabindex="0" role="button" aria-label="빨대사육장 먹탐장 중형 상세 보기">
         
         <div class="card-art"><img src="products/prod_13943423332.jpg" alt="빨대사육장 먹탐장 중형" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
@@ -682,7 +694,7 @@
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card " data-cat="먹탐장·파츠" data-no="13943386359" tabindex="0" role="button" aria-label="대형 먹탐장 상세 보기">
+      <article class="card ", data-cat="먹탐장·파츠" data-no="13943386359" tabindex="0" role="button" aria-label="대형 먹탐장 상세 보기">
         
         <div class="card-art"><img src="products/prod_13943386359.jpg" alt="대형 먹탐장" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
@@ -692,7 +704,7 @@
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card " data-cat="먹탐장·파츠" data-no="13867246995" tabindex="0" role="button" aria-label="푸르미 빨대사육장 먹탐장 일반형 상세 보기">
+      <article class="card ", data-cat="먹탐장·파츠" data-no="13867246995" tabindex="0" role="button" aria-label="푸르미 빨대사육장 먹탐장 일반형 상세 보기">
         
         <div class="card-art"><img src="products/prod_13867246995.jpg" alt="푸르미 빨대사육장 먹탐장 일반형" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
@@ -702,27 +714,27 @@
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card " data-cat="흡충기" data-no="13755569870" tabindex="0" role="button" aria-label="푸르미 흡충기 2세대 기본형 상세 보기">
+      <article class="card ", data-cat="흡충기" data-no="13755569870" tabindex="0" role="button" aria-label="푸르미 흡충기 2세대 기본형 상세 보기">
         
         <div class="card-art"><img src="products/prod_13755569870.jpg" alt="푸르미 흡충기 2세대 기본형" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
           <div class="eyebrow">흡충기</div>
           <h3>푸르미 흡충기 2세대 기본형</h3>
-          <div class="c-prices"><span class="c-price">30,000원</span><span class="c-was">50,000원</span></div>
+          <div class="c-prices"><span class="c-price">30,000원부터</span><span class="c-was">50,000원</span></div>
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card " data-cat="흡충기" data-no="13755516439" tabindex="0" role="button" aria-label="푸르미 흡충기 2세대 라이트 상세 보기">
+      <article class="card ", data-cat="흡충기" data-no="13755516439" tabindex="0" role="button" aria-label="푸르미 흡충기 2세대 라이트 상세 보기">
         
         <div class="card-art"><img src="products/prod_13755516439.jpg" alt="푸르미 흡충기 2세대 라이트" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
           <div class="eyebrow">흡충기</div>
           <h3>푸르미 흡충기 2세대 라이트</h3>
-          <div class="c-prices"><span class="c-price">20,000원</span></div>
+          <div class="c-prices"><span class="c-price">20,000원부터</span></div>
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card " data-cat="먹탐장·파츠" data-no="13755710567" tabindex="0" role="button" aria-label="코니칼 탄창 상세 보기">
+      <article class="card ", data-cat="먹탐장·파츠" data-no="13755710567" tabindex="0" role="button" aria-label="코니칼 탄창 상세 보기">
         
         <div class="card-art"><img src="products/prod_13755710567.jpg" alt="코니칼 탄창" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
@@ -732,7 +744,7 @@
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card " data-cat="먹탐장·파츠" data-no="13755637906" tabindex="0" role="button" aria-label="푸르미 누아 먹탐장 기본형 상세 보기">
+      <article class="card ", data-cat="먹탐장·파츠" data-no="13755637906" tabindex="0" role="button" aria-label="푸르미 누아 먹탐장 기본형 상세 보기">
         
         <div class="card-art"><img src="products/prod_13755637906.jpg" alt="푸르미 누아 먹탐장 기본형" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
@@ -742,7 +754,7 @@
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card " data-cat="먹탐장·파츠" data-no="13755625342" tabindex="0" role="button" aria-label="푸르미누아 대형 먹탐장 상세 보기">
+      <article class="card ", data-cat="먹탐장·파츠" data-no="13755625342" tabindex="0" role="button" aria-label="푸르미누아 대형 먹탐장 상세 보기">
         
         <div class="card-art"><img src="products/prod_13755625342.jpg" alt="푸르미누아 대형 먹탐장" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
@@ -752,7 +764,7 @@
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card  sold" data-cat="사육장" data-no="13673515175" tabindex="0" role="button" aria-label="누아맥스 상세 보기">
+      <article class="card  sold", data-cat="사육장" data-no="13673515175" tabindex="0" role="button" aria-label="누아맥스 상세 보기">
         <span class="badge-sold">품절</span>
         <div class="card-art"><img src="products/prod_13673515175.jpg" alt="누아맥스" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
@@ -762,7 +774,7 @@
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card  sold" data-cat="사육장" data-no="13650931303" tabindex="0" role="button" aria-label="푸르미 개미 키우기 세트 상세 보기">
+      <article class="card  sold", data-cat="사육장" data-no="13650931303" tabindex="0" role="button" aria-label="푸르미 개미 키우기 세트 상세 보기">
         <span class="badge-sold">품절</span>
         <div class="card-art"><img src="products/prod_13650931303.jpg" alt="푸르미 개미 키우기 세트" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
@@ -772,7 +784,7 @@
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card  sold" data-cat="먹탐장·파츠" data-no="13620683490" tabindex="0" role="button" aria-label="푸르미 코니칼 환기구 상세 보기">
+      <article class="card  sold", data-cat="먹탐장·파츠" data-no="13620683490" tabindex="0" role="button" aria-label="푸르미 코니칼 환기구 상세 보기">
         <span class="badge-sold">품절</span>
         <div class="card-art"><img src="products/prod_13620683490.jpg" alt="푸르미 코니칼 환기구" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
@@ -782,7 +794,7 @@
         </div>
         <div class="arrow-fab" aria-hidden="true">&rsaquo;</div>
       </article>
-      <article class="card  sold" data-cat="사육장" data-no="13303933354" tabindex="0" role="button" aria-label="푸르미 도토리개미,사육장 상세 보기">
+      <article class="card  sold", data-cat="사육장" data-no="13303933354" tabindex="0" role="button" aria-label="푸르미 도토리개미,사육장 상세 보기">
         <span class="badge-sold">품절</span>
         <div class="card-art"><img src="products/prod_13303933354.jpg" alt="푸르미 도토리개미,사육장" loading="lazy" width="820" height="462"></div>
         <div class="card-info">
@@ -831,6 +843,11 @@
       </div>
     </div>
     <p class="modal-desc" id="mDesc"></p>
+    <div class="opt-block" id="mOptBlock">
+      <div class="opt-title">스토어 옵션</div>
+      <div id="mOpts"></div>
+      <p class="opt-note">표시된 가격은 기본 구성이며, 옵션에 따라 가격이 달라집니다.</p>
+    </div>
     <ul class="spec-list" id="mSpecs"></ul>
     <p class="ship-note">배송비 4,000원 · 5만 원 이상 무료배송 · 우체국 택배</p>
     <div class="modal-actions">
@@ -841,7 +858,7 @@
 </div>
 
 <script>
-const PRODUCTS = {"13920967294": {"name": "푸르미 초콜릿 사육장", "cat": "사육장", "price": "55,000원", "sale": "75,000원", "sold": false, "img": "products/prod_13920967294.jpg", "desc": "나사 없이 열고 닫는 탈착식 사육장입니다. 내부 4mm 높이의 얕은 공간에 투명 폴리카보네이트 커버를 덮어 알·애벌레·번데기까지 관찰할 수 있고, 4mm 확장 파츠로 군체가 크면 사육 공간을 늘리거나 분리할 수 있습니다.", "specs": [["권장 대상", "소형종 개미"], ["내부 사육장 높이", "4mm"], ["체결 방식", "나사 없는 탈착식"], ["커버 재질", "폴리카보네이트"], ["기본 구성", "본체 1 · 투명 아크릴 14 · 빨간 아크릴 14 · 확장구 8 · 호스 8 · 20ml 공병 1"]], "url": "https://smartstore.naver.com/kimin3d/products/13920967294"}, "13867219639": {"name": "푸르미 빨대 사육장", "cat": "사육장", "price": "30,000원", "sale": "45,000원", "sold": false, "img": "products/prod_13867219639.jpg", "desc": "빨대형 사육 방식을 3D 프린팅으로 다시 만든 사육장입니다. 집개미·혹개미류가 좋아하는 좁고 어두운 공간을 제공하고, 개미 크기에 맞춰 3mm·4mm·6mm·8mm 네 규격 중에서 고릅니다. 하단 물탱크 4개로 수분을 관리하고 연결 파츠로 사육장을 이어 확장할 수 있습니다.", "specs": [["내부 규격", "3 · 4 · 6 · 8mm"], ["아크릴 크기", "가로 146 × 세로 102mm"], ["하단 물탱크", "4개 (최대 5일)"], ["확장 방식", "연결 파츠 연속 확장"], ["기본 구성", "본체 1 · 아크릴 2 · 고정 나사 24"]], "url": "https://smartstore.naver.com/kimin3d/products/13867219639"}, "13755460500": {"name": "푸르미 누아사육장 7세대 기본형", "cat": "사육장", "price": "19,900원", "sale": "25,000원", "sold": false, "img": "products/prod_13755460500.jpg", "desc": "하나의 본체에 내부 파츠만 바꿔 쓰는 모듈형 사육장입니다. 4mm·6mm·8mm 내부 높이와 기화식·석고식·혼합형 수분 공급 방식을 개미 종류에 맞춰 고를 수 있고, 석고가 더러워져도 파츠만 교체하면 됩니다. 초소형종은 탈출 위험이 있어 권장하지 않습니다.", "specs": [["수분 공급", "기화식 · 석고식 · 혼합형"], ["내부 높이", "4 · 6 · 8mm"], ["내부 구성", "룸형 · 평평형"], ["구조", "교체형 내부 파츠"], ["급수량", "약 15mL (주사기)"]], "url": "https://smartstore.naver.com/kimin3d/products/13755460500"}, "13943423332": {"name": "빨대사육장 먹탐장 중형", "cat": "먹탐장·파츠", "price": "7,000원", "sale": "9,000원", "sold": false, "img": "products/prod_13943423332.jpg", "desc": "빨대 사육장에 붙여 쓰는 먹이 공급·먹이 탐색 공간입니다. 환기구 2개로 내부 공기를 순환시킵니다.", "specs": [["크기", "가로 141 × 세로 90mm"], ["환기구", "2개"], ["기본 구성", "먹탐장 본체 1개"]], "url": "https://smartstore.naver.com/kimin3d/products/13943423332"}, "13943386359": {"name": "대형 먹탐장", "cat": "먹탐장·파츠", "price": "10,000원", "sale": "15,000원", "sold": false, "img": "products/prod_13943386359.jpg", "desc": "초콜릿 사육장과 같은 연결 규격을 쓰는 대형 먹탐장입니다. 환기구 3개에 가운데는 먹이 공급용 뚜껑으로 열리고, 온·습도 변화에도 뚜껑이 안정적으로 고정되도록 별도 파츠를 넣었습니다.", "specs": [["환기구", "3개"], ["중앙부", "먹이 공급용 뚜껑 · 환기구"], ["호환", "초콜릿 사육장 등 동일 연결 규격"], ["뚜껑", "별도 고정 파츠 적용"]], "url": "https://smartstore.naver.com/kimin3d/products/13943386359"}, "13867246995": {"name": "푸르미 빨대사육장 먹탐장 일반형", "cat": "먹탐장·파츠", "price": "5,000원", "sale": "8,000원", "sold": false, "img": "products/prod_13867246995.jpg", "desc": "빨대 사육장에 먹이탐색장을 연결하는 부품입니다. 3mm·4mm는 연결 호스를, 6mm·8mm는 플라스틱 마개를 빼고 먹탐장을 장착한 뒤 나사 2개로 고정합니다.", "specs": [["3·4mm 연결", "고무 호스 방식"], ["6·8mm 연결", "플라스틱 마개 방식"], ["기본 구성", "먹탐장 1개"]], "url": "https://smartstore.naver.com/kimin3d/products/13867246995"}, "13755569870": {"name": "푸르미 흡충기 2세대 기본형", "cat": "흡충기", "price": "30,000원", "sale": "50,000원", "sold": false, "img": "products/prod_13755569870.jpg", "desc": "환기구와 필터를 하나로 합친 코니칼 구조의 흡충기입니다. 슬라이드로 빠르게 탈착하고, 흙과 작은 자갈까지 빨아들이는 넓은 흡입 통로를 갖췄습니다. 헬릭스케어 무선 청소기를 기반으로 설계했고, 흡입구는 외경 11mm 버블티 빨대와 호환됩니다.", "specs": [["필터", "슬라이드 탈착형 코니칼 환기구"], ["흡입구", "외경 11mm 빨대 호환"], ["기반", "헬릭스케어 차량용 무선 청소기"], ["기본 구성", "파츠 본체 1 · 흡입구 빨대 2 · 코니칼 필터 2 · 코니칼 튜브 2"], ["제작", "주문 제작 · 발송까지 평일 2~4일"]], "url": "https://smartstore.naver.com/kimin3d/products/13755569870"}, "13755516439": {"name": "푸르미 흡충기 2세대 라이트", "cat": "흡충기", "price": "20,000원", "sale": "", "sold": false, "img": "products/prod_13755516439.jpg", "desc": "다이소 청소기와 함께 쓰는 라이트 구성입니다. 2세대 기본형이 코니칼 환기구를 필터로 쓰는 것과 달리, 라이트는 별도의 슬라이드 필터 파츠를 사용합니다.", "specs": [["구성", "다이소 청소기 포함"], ["필터", "별도 슬라이드 필터 파츠"], ["제작", "주문 제작"]], "url": "https://smartstore.naver.com/kimin3d/products/13755516439"}, "13755710567": {"name": "코니칼 탄창", "cat": "먹탐장·파츠", "price": "35,000원", "sale": "40,000원", "sold": false, "img": "products/prod_13755710567.jpg", "desc": "흡충기 2세대 기본형의 필터 파츠와 호환되는 예비 탄창입니다. 키링처럼 가방에 걸어 다니다가 흙이 차면 기본형에서 빼서 슬라이드로 탄창에 장착하면 교체가 끝납니다.", "specs": [["호환", "흡충기 2세대 기본형 필터 파츠"], ["휴대", "키링형"], ["교체", "슬라이드 장착"]], "url": "https://smartstore.naver.com/kimin3d/products/13755710567"}, "13755637906": {"name": "푸르미 누아 먹탐장 기본형", "cat": "먹탐장·파츠", "price": "5,000원", "sale": "", "sold": false, "img": "products/prod_13755637906.jpg", "desc": "누아 사육장에 붙여 쓰는 먹탐장 기본형입니다. 상세 페이지는 준비 중이며, 자세한 사양은 스토어 상품 페이지에서 확인해 주세요.", "specs": [["용도", "누아 사육장 먹이 급여 · 관찰"], ["상태", "판매 중"]], "url": "https://smartstore.naver.com/kimin3d/products/13755637906"}, "13755625342": {"name": "푸르미누아 대형 먹탐장", "cat": "먹탐장·파츠", "price": "7,000원", "sale": "", "sold": false, "img": "products/prod_13755625342.jpg", "desc": "누아 사육장에 붙여 쓰는 대형 먹탐장입니다. 상세 페이지는 준비 중이며, 자세한 사양은 스토어 상품 페이지에서 확인해 주세요.", "specs": [["용도", "누아 사육장 먹이 급여 · 관찰"], ["상태", "판매 중"]], "url": "https://smartstore.naver.com/kimin3d/products/13755625342"}, "13673515175": {"name": "누아맥스", "cat": "사육장", "price": "150,000원", "sale": "200,000원", "sold": true, "img": "products/prod_13673515175.jpg", "desc": "현재 품절된 모델입니다. 자세한 사양과 재입고 일정은 스토어 상품 페이지에서 확인해 주세요.", "specs": [["상태", "품절"], ["분류", "누아 시리즈 사육장"]], "url": "https://smartstore.naver.com/kimin3d/products/13673515175"}, "13650931303": {"name": "푸르미 개미 키우기 세트", "cat": "사육장", "price": "38,000원", "sale": "50,000원", "sold": true, "img": "products/prod_13650931303.jpg", "desc": "일본왕개미 키우기 세트와 한국홍가슴개미 키우기 세트 중에서 고르는 구성으로, 2~3군체를 함께 시작할 수 있는 세트입니다. 현재 품절입니다.", "specs": [["구성", "일본왕개미 · 한국홍가슴개미 중 선택"], ["군체", "2~3군체"], ["상태", "품절"]], "url": "https://smartstore.naver.com/kimin3d/products/13650931303"}, "13620683490": {"name": "푸르미 코니칼 환기구", "cat": "먹탐장·파츠", "price": "2,000원", "sale": "5,000원", "sold": true, "img": "products/prod_13620683490.jpg", "desc": "코니칼 튜브에 장기간 군체를 보관할 때 쓰는 환기구입니다. 80메쉬 초미세 메쉬망으로 초소형 개미와 트리발집개미도 빠져나가지 못하게 막아 줍니다.", "specs": [["메쉬", "80메쉬 초미세 메쉬망"], ["용도", "코니칼 튜브 환기"], ["상태", "품절"]], "url": "https://smartstore.naver.com/kimin3d/products/13620683490"}, "13303933354": {"name": "푸르미 도토리개미,사육장", "cat": "사육장", "price": "18,000원", "sale": "26,000원", "sold": true, "img": "products/prod_13303933354.jpg", "desc": "도토리개미 사육장 상품입니다. 현재 품절 상태이며, 상세 안내는 스토어 상품 페이지에서 확인해 주세요.", "specs": [["분류", "사육장"], ["상태", "품절"]], "url": "https://smartstore.naver.com/kimin3d/products/13303933354"}, "mascots": {"name": "인혹이 · 일왕이 · 노랭이", "cat": "CHARACTERS", "price": "푸르미 공식 개미 삼총사", "sale": "", "sold": false, "img": "trio.png", "desc": "푸르미 스토어의 공식 마스코트 삼총사입니다. 인혹이는 인도혹개미, 일왕이는 일본왕개미, 노랭이는 푸르미의 노란 마스코트입니다.", "specs": [["인혹이", "인도혹개미 (빨강)"], ["일왕이", "일본왕개미 (검정)"], ["노랭이", "푸르미 마스코트 (노랑)"]], "url": "https://smartstore.naver.com/kimin3d"}};
+const PRODUCTS = {"13920967294": {"name": "푸르미 초콜릿 사육장", "cat": "사육장", "price": "55,000원", "sale": "75,000원", "sold": false, "img": "products/prod_13920967294.jpg", "desc": "나사 없이 열고 닫는 탈착식 사육장입니다. 내부 4mm 높이의 얕은 공간에 투명 폴리카보네이트 커버를 덮어 알·애벌레·번데기까지 관찰할 수 있고, 4mm 확장 파츠로 군체가 크면 사육 공간을 늘리거나 분리할 수 있습니다.", "specs": [["권장 대상", "소형종 개미"], ["내부 사육장 높이", "4mm"], ["체결 방식", "나사 없는 탈착식"], ["커버 재질", "폴리카보네이트"], ["기본 구성", "본체 1 · 투명 아크릴 14 · 빨간 아크릴 14 · 확장구 8 · 호스 8 · 20ml 공병 1"]], "url": "https://smartstore.naver.com/kimin3d/products/13920967294", "opts": []}, "13867219639": {"name": "푸르미 빨대 사육장", "cat": "사육장", "price": "30,000원부터", "sale": "45,000원", "sold": false, "img": "products/prod_13867219639.jpg", "desc": "빨대형 사육 방식을 3D 프린팅으로 다시 만든 사육장입니다. 집개미·혹개미류가 좋아하는 좁고 어두운 공간을 제공하고, 개미 크기에 맞춰 3mm·4mm·6mm·8mm 네 규격 중에서 고릅니다. 하단 물탱크 4개로 수분을 관리하고 연결 파츠로 사육장을 이어 확장할 수 있습니다.", "specs": [["내부 규격", "3 · 4 · 6 · 8mm"], ["아크릴 크기", "가로 146 × 세로 102mm"], ["하단 물탱크", "4개 (최대 5일)"], ["확장 방식", "연결 파츠 연속 확장"], ["기본 구성", "본체 1 · 아크릴 2 · 고정 나사 24"]], "url": "https://smartstore.naver.com/kimin3d/products/13867219639", "opts": [{"name": "높이", "values": [{"t": "3mm (집개미류)", "p": 0}, {"t": "4mm (소형종)", "p": 0}, {"t": "6mm (중형종)", "p": 5000}, {"t": "8mm (대형종)", "p": 5000}]}]}, "13755460500": {"name": "푸르미 누아사육장 7세대 기본형", "cat": "사육장", "price": "19,900원부터", "sale": "25,000원", "sold": false, "img": "products/prod_13755460500.jpg", "desc": "하나의 본체에 내부 파츠만 바꿔 쓰는 모듈형 사육장입니다. 4mm·6mm·8mm 내부 높이와 기화식·석고식·혼합형 수분 공급 방식을 개미 종류에 맞춰 고를 수 있고, 석고가 더러워져도 파츠만 교체하면 됩니다. 초소형종은 탈출 위험이 있어 권장하지 않습니다.", "specs": [["수분 공급", "기화식 · 석고식 · 혼합형"], ["내부 높이", "4 · 6 · 8mm"], ["내부 구성", "룸형 · 평평형"], ["구조", "교체형 내부 파츠"], ["급수량", "약 15mL (주사기)"]], "url": "https://smartstore.naver.com/kimin3d/products/13755460500", "opts": [{"name": "본체컬러", "values": [{"t": "갈색 베이지", "p": 0}, {"t": "블랙 베이지", "p": 0}]}, {"name": "내부파츠", "values": [{"t": "기화식 평평형 4mm", "p": 4000}, {"t": "기화식 평평형 6mm", "p": 4000}, {"t": "기화식 평평형 8mm", "p": 4000}, {"t": "기화식 4룸형 4mm", "p": 7000}, {"t": "기화식 4룸형 6mm", "p": 7000}, {"t": "기화식 4룸형 8mm", "p": 7000}, {"t": "석고식 평평형 4mm", "p": 5000}, {"t": "석고식 평평형 6mm", "p": 5000}, {"t": "석고식 평평형 8mm", "p": 5000}, {"t": "석고식 4룸형 4mm", "p": 7500}, {"t": "석고식 4룸형 6mm", "p": 7500}, {"t": "석고식 4룸형 8mm", "p": 7500}, {"t": "석고&기화 평평형 4mm", "p": 5000}, {"t": "석고&기화 평평형 6mm", "p": 5000}, {"t": "석고&기화 평평형 8mm", "p": 5000}, {"t": "석고&기화 4룸형 4mm", "p": 7500}, {"t": "석고&기화 4룸형 6mm", "p": 7500}, {"t": "석고&기화 4룸형 8mm", "p": 7500}]}]}, "13943423332": {"name": "빨대사육장 먹탐장 중형", "cat": "먹탐장·파츠", "price": "7,000원", "sale": "9,000원", "sold": false, "img": "products/prod_13943423332.jpg", "desc": "빨대 사육장에 붙여 쓰는 먹이 공급·먹이 탐색 공간입니다. 환기구 2개로 내부 공기를 순환시킵니다.", "specs": [["크기", "가로 141 × 세로 90mm"], ["환기구", "2개"], ["기본 구성", "먹탐장 본체 1개"]], "url": "https://smartstore.naver.com/kimin3d/products/13943423332", "opts": []}, "13943386359": {"name": "대형 먹탐장", "cat": "먹탐장·파츠", "price": "10,000원", "sale": "15,000원", "sold": false, "img": "products/prod_13943386359.jpg", "desc": "초콜릿 사육장과 같은 연결 규격을 쓰는 대형 먹탐장입니다. 환기구 3개에 가운데는 먹이 공급용 뚜껑으로 열리고, 온·습도 변화에도 뚜껑이 안정적으로 고정되도록 별도 파츠를 넣었습니다.", "specs": [["환기구", "3개"], ["중앙부", "먹이 공급용 뚜껑 · 환기구"], ["호환", "초콜릿 사육장 등 동일 연결 규격"], ["뚜껑", "별도 고정 파츠 적용"]], "url": "https://smartstore.naver.com/kimin3d/products/13943386359", "opts": []}, "13867246995": {"name": "푸르미 빨대사육장 먹탐장 일반형", "cat": "먹탐장·파츠", "price": "5,000원", "sale": "8,000원", "sold": false, "img": "products/prod_13867246995.jpg", "desc": "빨대 사육장에 먹이탐색장을 연결하는 부품입니다. 3mm·4mm는 연결 호스를, 6mm·8mm는 플라스틱 마개를 빼고 먹탐장을 장착한 뒤 나사 2개로 고정합니다.", "specs": [["3·4mm 연결", "고무 호스 방식"], ["6·8mm 연결", "플라스틱 마개 방식"], ["기본 구성", "먹탐장 1개"]], "url": "https://smartstore.naver.com/kimin3d/products/13867246995", "opts": []}, "13755569870": {"name": "푸르미 흡충기 2세대 기본형", "cat": "흡충기", "price": "30,000원부터", "sale": "50,000원", "sold": false, "img": "products/prod_13755569870.jpg", "desc": "환기구와 필터를 하나로 합친 코니칼 구조의 흡충기입니다. 슬라이드로 빠르게 탈착하고, 흙과 작은 자갈까지 빨아들이는 넓은 흡입 통로를 갖췄습니다. 헬릭스케어 무선 청소기를 기반으로 설계했고, 흡입구는 외경 11mm 버블티 빨대와 호환됩니다.", "specs": [["필터", "슬라이드 탈착형 코니칼 환기구"], ["흡입구", "외경 11mm 빨대 호환"], ["기반", "헬릭스케어 차량용 무선 청소기"], ["기본 구성", "파츠 본체 1 · 흡입구 빨대 2 · 코니칼 필터 2 · 코니칼 튜브 2"], ["제작", "주문 제작 · 발송까지 평일 2~4일"]], "url": "https://smartstore.naver.com/kimin3d/products/13755569870", "opts": [{"name": "흡충기 옵션", "values": [{"t": "청소기 미포함", "p": 0}, {"t": "청소기 포함", "p": 21800, "s": true}]}]}, "13755516439": {"name": "푸르미 흡충기 2세대 라이트", "cat": "흡충기", "price": "20,000원부터", "sale": "", "sold": false, "img": "products/prod_13755516439.jpg", "desc": "다이소 청소기와 함께 쓰는 라이트 구성입니다. 2세대 기본형이 코니칼 환기구를 필터로 쓰는 것과 달리, 라이트는 별도의 슬라이드 필터 파츠를 사용합니다.", "specs": [["구성", "다이소 청소기 포함"], ["필터", "별도 슬라이드 필터 파츠"], ["제작", "주문 제작"]], "url": "https://smartstore.naver.com/kimin3d/products/13755516439", "opts": [{"name": "흡충기 옵션", "values": [{"t": "다이소 청소기 미포함", "p": 0}, {"t": "다이소 청소기 포함", "p": 5000}]}]}, "13755710567": {"name": "코니칼 탄창", "cat": "먹탐장·파츠", "price": "35,000원", "sale": "40,000원", "sold": false, "img": "products/prod_13755710567.jpg", "desc": "흡충기 2세대 기본형의 필터 파츠와 호환되는 예비 탄창입니다. 키링처럼 가방에 걸어 다니다가 흙이 차면 기본형에서 빼서 슬라이드로 탄창에 장착하면 교체가 끝납니다.", "specs": [["호환", "흡충기 2세대 기본형 필터 파츠"], ["휴대", "키링형"], ["교체", "슬라이드 장착"]], "url": "https://smartstore.naver.com/kimin3d/products/13755710567", "opts": []}, "13755637906": {"name": "푸르미 누아 먹탐장 기본형", "cat": "먹탐장·파츠", "price": "5,000원", "sale": "", "sold": false, "img": "products/prod_13755637906.jpg", "desc": "누아 사육장에 붙여 쓰는 먹탐장 기본형입니다. 상세 페이지는 준비 중이며, 자세한 사양은 스토어 상품 페이지에서 확인해 주세요.", "specs": [["용도", "누아 사육장 먹이 급여 · 관찰"], ["상태", "판매 중"]], "url": "https://smartstore.naver.com/kimin3d/products/13755637906", "opts": []}, "13755625342": {"name": "푸르미누아 대형 먹탐장", "cat": "먹탐장·파츠", "price": "7,000원", "sale": "", "sold": false, "img": "products/prod_13755625342.jpg", "desc": "누아 사육장에 붙여 쓰는 대형 먹탐장입니다. 상세 페이지는 준비 중이며, 자세한 사양은 스토어 상품 페이지에서 확인해 주세요.", "specs": [["용도", "누아 사육장 먹이 급여 · 관찰"], ["상태", "판매 중"]], "url": "https://smartstore.naver.com/kimin3d/products/13755625342", "opts": []}, "13673515175": {"name": "누아맥스", "cat": "사육장", "price": "150,000원", "sale": "200,000원", "sold": true, "img": "products/prod_13673515175.jpg", "desc": "현재 품절된 모델입니다. 자세한 사양과 재입고 일정은 스토어 상품 페이지에서 확인해 주세요.", "specs": [["상태", "품절"], ["분류", "누아 시리즈 사육장"]], "url": "https://smartstore.naver.com/kimin3d/products/13673515175", "opts": []}, "13650931303": {"name": "푸르미 개미 키우기 세트", "cat": "사육장", "price": "38,000원", "sale": "50,000원", "sold": true, "img": "products/prod_13650931303.jpg", "desc": "일본왕개미 키우기 세트와 한국홍가슴개미 키우기 세트 중에서 고르는 구성으로, 2~3군체를 함께 시작할 수 있는 세트입니다. 현재 품절입니다.", "specs": [["구성", "일본왕개미 · 한국홍가슴개미 중 선택"], ["군체", "2~3군체"], ["상태", "품절"]], "url": "https://smartstore.naver.com/kimin3d/products/13650931303", "opts": []}, "13620683490": {"name": "푸르미 코니칼 환기구", "cat": "먹탐장·파츠", "price": "2,000원", "sale": "5,000원", "sold": true, "img": "products/prod_13620683490.jpg", "desc": "코니칼 튜브에 장기간 군체를 보관할 때 쓰는 환기구입니다. 80메쉬 초미세 메쉬망으로 초소형 개미와 트리발집개미도 빠져나가지 못하게 막아 줍니다.", "specs": [["메쉬", "80메쉬 초미세 메쉬망"], ["용도", "코니칼 튜브 환기"], ["상태", "품절"]], "url": "https://smartstore.naver.com/kimin3d/products/13620683490", "opts": []}, "13303933354": {"name": "푸르미 도토리개미,사육장", "cat": "사육장", "price": "18,000원", "sale": "26,000원", "sold": true, "img": "products/prod_13303933354.jpg", "desc": "도토리개미 사육장 상품입니다. 현재 품절 상태이며, 상세 안내는 스토어 상품 페이지에서 확인해 주세요.", "specs": [["분류", "사육장"], ["상태", "품절"]], "url": "https://smartstore.naver.com/kimin3d/products/13303933354", "opts": [{"name": "도토리사육장", "values": [{"t": "도토리 4룸 높은형", "p": 0, "s": true}, {"t": "도토리 4룸 낮은형", "p": 0, "s": true}, {"t": "도토리 높은형", "p": 0, "s": true}, {"t": "도토리 낮은형", "p": 0, "s": true}]}]}, "mascots": {"name": "인혹이 · 일왕이 · 노랭이", "cat": "CHARACTERS", "price": "푸르미 공식 개미 삼총사", "opts": [], "sale": "", "sold": false, "img": "trio.png", "desc": "푸르미 스토어의 공식 마스코트 삼총사입니다. 인혹이는 인도혹개미, 일왕이는 일본왕개미, 노랭이는 푸르미의 노란 마스코트입니다.", "specs": [["인혹이", "인도혹개미 (빨강)"], ["일왕이", "일본왕개미 (검정)"], ["노랭이", "푸르미 마스코트 (노랑)"]], "url": "https://smartstore.naver.com/kimin3d"}};
 
 let currentKey = null;
 function isWished(k) { return localStorage.getItem('wish_' + k) === '1'; }
@@ -863,6 +880,13 @@ function openModal(k) {
   document.getElementById('mPrice').innerHTML = p.price + (p.sale ? '<span class="was">' + p.sale + '</span>' : '');
   document.getElementById('mSold').innerHTML = p.sold ? '<span class="modal-sold">품절</span>' : '';
   document.getElementById('mDesc').textContent = p.desc;
+  const optBox = document.getElementById('mOpts');
+  document.getElementById('mOptBlock').style.display = (p.opts && p.opts.length) ? '' : 'none';
+  optBox.innerHTML = (p.opts || []).map(g => '<div class="opt-group"><div class="opt-group-name">' + g.name + '</div><div class="opt-values">' +
+    g.values.map(v => '<span class="opt-chip' + (v.s ? ' dim' : '') + '">' + v.t +
+      (v.p ? ' <em>+' + v.p.toLocaleString('ko-KR') + '원</em>' : '') +
+      (v.s ? ' <em style="color:var(--sub)">품절</em>' : '') + '</span>').join('') +
+    '</div></div>').join('');
   document.getElementById('mSpecs').innerHTML = p.specs.map(([a, b]) => '<li><span>' + a + '</span><span>' + b + '</span></li>').join('');
   const buy = document.getElementById('mBuy');
   buy.href = p.url;
